@@ -1,1 +1,3 @@
-> Mi nombre es @intelguasoft, y yo soy tu dios.
+> “La brecha entre la teoría y la práctica no es tan larga en teoría como lo es en práctica”
+
+> @intelguasoft
